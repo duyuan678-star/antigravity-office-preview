@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "office-preview",
+  "displayName": "Office Preview",
+  "version": "1.0.0",
+  "description": "Preview local PowerPoint, Word, and PDF files inside Antigravity with continuous scroll, instant first-page rendering, and box-select AI collaboration.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "duyuan678-star",
+    "url": "https://github.com/duyuan678-star"
+  },
+  "homepage": "https://github.com/duyuan678-star/antigravity-office-preview",
+  "repository": "https://github.com/duyuan678-star/antigravity-office-preview",
+  "license": "MIT",
+  "keywords": [
+    "office",
+    "powerpoint",
+    "pptx",
+    "word",
+    "docx",
+    "preview",
+    "mcp-app"
+  ],
+  "suggestedPrompts": [
+    "Preview the PowerPoint and Word documents in the current workspace",
+    "Open Office Preview in the side pane",
+    "Inspect the selected region of my presentation and suggest improvements"
+  ]
+}

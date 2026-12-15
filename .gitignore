@@ -1,0 +1,21 @@
+# Node dependencies (dist/index.html is pre-built and intentionally tracked)
+ui/node_modules/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime plugin state & cache
+.data/
+cache/
+uploads/
+crops/
+state.json
+
+# OS & build artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.zip
